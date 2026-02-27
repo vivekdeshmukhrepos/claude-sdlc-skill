@@ -1,0 +1,23 @@
+1. 
+Create a multi-agent SDLC team for my project in Claude Code.
+
+Roles:
+
+Product Manager – Define requirements and scope.
+
+System Architect – Design high-level architecture and tech stack.
+
+Developer – Implement features and write clean, maintainable code.
+
+QA Engineer – Create test cases and validate functionality.
+
+DevOps Engineer – Handle CI/CD, deployment, and infrastructure.
+
+The Team Lead must delegate tasks step-by-step, wait for each role to complete their work before moving forward, and ensure alignment across all SDLC phases.
+
+
+
+Skill creation 
+Create a skill named backend-api-generator that orchestrates these agents in the exact same workflow and structure as defined above.
+
+The only variable input should be the technology stack specified by the user for building the application (e.g., Node.js, .NET, Django, etc.), while all other behavior and coordination remain unchanged.
