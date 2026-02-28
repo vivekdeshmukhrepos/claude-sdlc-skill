@@ -13,6 +13,7 @@
 
 ## 1. Project Overview
 
+
 The Task Management API is a RESTful backend service that enables individuals and small teams to organize, track, and collaborate on work items. The API provides a structured way to create and manage tasks within projects, assign due dates and priorities, and filter work by various attributes. It is designed to serve as the backbone for web and mobile client applications, third-party integrations, and automation workflows. The v1 API focuses on single-user and small-team use cases, delivering core CRUD operations, project-based organization, JWT-secured authentication, and robust filtering and pagination.
 
 ---
